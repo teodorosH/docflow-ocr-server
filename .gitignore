@@ -2,7 +2,7 @@
 venv/
 .venv/
 env/
-
+README.md
 # Python Cache & Compiled Files
 __pycache__/
 *.py[cod]
